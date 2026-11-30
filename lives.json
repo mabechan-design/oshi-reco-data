@@ -1,97 +1,5 @@
 [
   {
-    "title": "TAKUYA KIMURA Live Tour 2026 Checkpoint",
-    "date": "2026.09.05-2026.11.23",
-    "category": "CONCERT",
-    "venues": [
-      {
-        "date": "2026.09.05",
-        "venue": "兵庫県 GLION ARENA KOBE 17:00"
-      },
-      {
-        "date": "2026.09.06",
-        "venue": "兵庫県 GLION ARENA KOBE 17:00"
-      },
-      {
-        "date": "2026.09.26",
-        "venue": "ソウル INSPIRE ARENA 16:00"
-      },
-      {
-        "date": "2026.10.07",
-        "venue": "福岡県 マリンメッセ福岡A館 17:00"
-      },
-      {
-        "date": "2026.11.13",
-        "venue": "台北 Taipei Music Center 19:00"
-      },
-      {
-        "date": "2026.11.14",
-        "venue": "台北 Taipei Music Center 18:00"
-      },
-      {
-        "date": "2026.11.21",
-        "venue": "千葉県 ららアリーナ 東京ベイ 18:00"
-      },
-      {
-        "date": "2026.11.22",
-        "venue": "千葉県 ららアリーナ 東京ベイ 17:00"
-      },
-      {
-        "date": "2026.11.23",
-        "venue": "千葉県 ららアリーナ 東京ベイ 17:00"
-      }
-    ],
-    "artists": [
-      "木村拓哉"
-    ]
-  },
-  {
-    "title": "A.B.C-Z Concert Tour 2026 The Way of L.O.V-E",
-    "date": "2026.10.14-2026.11.24",
-    "category": "CONCERT",
-    "venues": [
-      {
-        "date": "2026.10.14",
-        "venue": "大阪府 オリックス劇場 18:00"
-      },
-      {
-        "date": "2026.10.15",
-        "venue": "大阪府 オリックス劇場 13:00"
-      },
-      {
-        "date": "2026.10.15",
-        "venue": "大阪府 オリックス劇場 18:00"
-      },
-      {
-        "date": "2026.10.19",
-        "venue": "愛知県 刈谷市総合文化センター 大ホール 18:00"
-      },
-      {
-        "date": "2026.10.20",
-        "venue": "愛知県 刈谷市総合文化センター 大ホール 13:00"
-      },
-      {
-        "date": "2026.10.20",
-        "venue": "愛知県 刈谷市総合文化センター 大ホール 18:00"
-      },
-      {
-        "date": "2026.10.31",
-        "venue": "東京都 東京ガーデンシアター 18:00"
-      },
-      {
-        "date": "2026.11.01",
-        "venue": "東京都 東京ガーデンシアター 17:00"
-      },
-      {
-        "date": "2026.11.24",
-        "venue": "福岡県 福岡サンパレス 18:00"
-      }
-    ],
-    "artists": [
-      "A.B.C-Z"
-    ]
-  },
-  {
     "title": "Snow Man DOME TOUR 2026-2027 ALL SUITE",
     "date": "2026.10.30-2027.01.07",
     "category": "CONCERT",
@@ -171,48 +79,6 @@
     ],
     "artists": [
       "Snow Man"
-    ]
-  },
-  {
-    "title": "ATSUHIRO Live Third! ～Yellow Kiss 2026 by BBL～",
-    "date": "2026.11.14-2026.11.28",
-    "category": "CONCERT",
-    "venues": [
-      {
-        "date": "2026.11.14",
-        "venue": "神奈川県 Billboard Live YOKOHAMA 15:00"
-      },
-      {
-        "date": "2026.11.14",
-        "venue": "神奈川県 Billboard Live YOKOHAMA 18:00"
-      },
-      {
-        "date": "2026.11.15",
-        "venue": "神奈川県 Billboard Live YOKOHAMA 15:00"
-      },
-      {
-        "date": "2026.11.15",
-        "venue": "神奈川県 Billboard Live YOKOHAMA 18:00"
-      },
-      {
-        "date": "2026.11.28",
-        "venue": "神奈川県 Billboard Live YOKOHAMA 15:00"
-      },
-      {
-        "date": "2026.11.28",
-        "venue": "神奈川県 Billboard Live YOKOHAMA 18:00"
-      },
-      {
-        "date": "2026.11.21",
-        "venue": "大阪府 Billboard Live OSAKA 15:00"
-      },
-      {
-        "date": "2026.11.21",
-        "venue": "大阪府 Billboard Live OSAKA 18:00"
-      }
-    ],
-    "artists": [
-      "佐藤アツヒロ"
     ]
   },
   {
@@ -296,6 +162,33 @@
     ]
   },
   {
+    "title": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
+    "date": "2026.12.31",
+    "category": "CONCERT",
+    "venues": [
+      {
+        "date": "2026.12.31",
+        "venue": "東京都 東京ドーム 21:45"
+      }
+    ],
+    "artists": [
+      "櫻井翔",
+      "NEWS",
+      "Hey! Say! JUMP",
+      "Kis-My-Ft2",
+      "中島健人",
+      "A.B.C-Z",
+      "King & Prince",
+      "SixTONES",
+      "Snow Man",
+      "なにわ男子",
+      "Travis Japan",
+      "Aぇ! group",
+      "ふぉ～ゆ～",
+      "KEY TO LIT"
+    ]
+  },
+  {
     "title": "なにわ男子 DOME LIVE 2026-2027 「ND⁵⁺」     ～あけおめぇ 初夢ぇ Stay with MEE～",
     "date": "2026.12.31-2027.01.16",
     "category": "CONCERT",
@@ -320,13 +213,6 @@
     "artists": [
       "なにわ男子"
     ]
-  },
-  {
-    "title": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
-    "date": "2026.12.31-2027.01.01",
-    "category": "CONCERT",
-    "venues": [],
-    "artists": []
   },
   {
     "title": "Travis Japan Concert Tour 2027 Jewelry Basket",
@@ -842,122 +728,6 @@
     ]
   },
   {
-    "title": "百鬼夜鏡",
-    "date": "2026.11.03-2026.11.26",
-    "category": "STAGE",
-    "venues": [
-      {
-        "date": "2026.11.03",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 18:00"
-      },
-      {
-        "date": "2026.11.05",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.05",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 18:00"
-      },
-      {
-        "date": "2026.11.06",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.07",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.07",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 18:00"
-      },
-      {
-        "date": "2026.11.08",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.09",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.10",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.12",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.12",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 18:00"
-      },
-      {
-        "date": "2026.11.14",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.15",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.15",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 18:00"
-      },
-      {
-        "date": "2026.11.16",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.17",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.17",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 18:00"
-      },
-      {
-        "date": "2026.11.19",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.19",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 18:00"
-      },
-      {
-        "date": "2026.11.20",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.21",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.21",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 18:00"
-      },
-      {
-        "date": "2026.11.22",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.23",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.26",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 12:30"
-      },
-      {
-        "date": "2026.11.26",
-        "venue": "東京都 EX THEATER ARIAKE (東京ドリームパーク内) 18:00"
-      }
-    ],
-    "artists": [
-      "松崎祐介",
-      "戸塚祥太",
-      "薮宏太"
-    ]
-  },
-  {
     "title": "グレンギャリー・グレンロス",
     "date": "2026.11.06-2026.12.11",
     "category": "STAGE",
@@ -1313,24 +1083,6 @@
     ],
     "artists": [
       "藤井直樹"
-    ]
-  },
-  {
-    "title": "アニマックス朗読劇「逆転裁判Re:1」",
-    "date": "2026.11.29",
-    "category": "STAGE",
-    "venues": [
-      {
-        "date": "2026.11.29",
-        "venue": "東京都 シアター1010 13:00"
-      },
-      {
-        "date": "2026.11.29",
-        "venue": "東京都 シアター1010 18:00"
-      }
-    ],
-    "artists": [
-      "宮田俊哉"
     ]
   },
   {
@@ -1691,10 +1443,7 @@
       }
     ],
     "artists": [
-      "ふぉ～ゆ～",
-      "辰巳雄大",
-      "越岡裕貴",
-      "松崎祐介）"
+      "ふぉ～ゆ～"
     ]
   },
   {
@@ -2711,12 +2460,94 @@
     "title": "ふぉ〜ゆ〜シン喜劇2027",
     "date": "2027.03.26-2027.04.11",
     "category": "STAGE",
-    "venues": [],
+    "venues": [
+      {
+        "date": "2027.03.26",
+        "venue": "東京都 IMM THEATER 18:00"
+      },
+      {
+        "date": "2027.03.27",
+        "venue": "東京都 IMM THEATER 12:00"
+      },
+      {
+        "date": "2027.03.27",
+        "venue": "東京都 IMM THEATER 16:30"
+      },
+      {
+        "date": "2027.03.28",
+        "venue": "東京都 IMM THEATER 12:00"
+      },
+      {
+        "date": "2027.03.28",
+        "venue": "東京都 IMM THEATER 16:30"
+      },
+      {
+        "date": "2027.03.30",
+        "venue": "東京都 IMM THEATER 13:30"
+      },
+      {
+        "date": "2027.03.30",
+        "venue": "東京都 IMM THEATER 18:00"
+      },
+      {
+        "date": "2027.03.31",
+        "venue": "東京都 IMM THEATER 13:30"
+      },
+      {
+        "date": "2027.04.01",
+        "venue": "東京都 IMM THEATER 13:30"
+      },
+      {
+        "date": "2027.04.01",
+        "venue": "東京都 IMM THEATER 18:00"
+      },
+      {
+        "date": "2027.04.02",
+        "venue": "東京都 IMM THEATER 18:00"
+      },
+      {
+        "date": "2027.04.03",
+        "venue": "東京都 IMM THEATER 12:00"
+      },
+      {
+        "date": "2027.04.03",
+        "venue": "東京都 IMM THEATER 16:30"
+      },
+      {
+        "date": "2027.04.04",
+        "venue": "東京都 IMM THEATER 12:00"
+      },
+      {
+        "date": "2027.04.04",
+        "venue": "東京都 IMM THEATER 16:30"
+      },
+      {
+        "date": "2027.04.08",
+        "venue": "大阪府 COOL JAPAN PARK OSAKA TTホール 18:00"
+      },
+      {
+        "date": "2027.04.09",
+        "venue": "大阪府 COOL JAPAN PARK OSAKA TTホール 13:30"
+      },
+      {
+        "date": "2027.04.09",
+        "venue": "大阪府 COOL JAPAN PARK OSAKA TTホール 18:00"
+      },
+      {
+        "date": "2027.04.10",
+        "venue": "大阪府 COOL JAPAN PARK OSAKA TTホール 12:00"
+      },
+      {
+        "date": "2027.04.10",
+        "venue": "大阪府 COOL JAPAN PARK OSAKA TTホール 16:30"
+      },
+      {
+        "date": "2027.04.11",
+        "venue": "大阪府 COOL JAPAN PARK OSAKA TTホール 12:00"
+      }
+    ],
     "artists": [
-      "ふぉ〜ゆ〜",
-      "辰巳雄大",
-      "越岡裕貴",
-      "松崎祐介）"
+      "ふぉ〜ゆ〜"
     ]
   },
   {
@@ -2869,28 +2700,6 @@
     "venues": [],
     "artists": [
       "SixTONES"
-    ]
-  },
-  {
-    "title": "U.T.O.T.A.K.U YUTO NAKAJIMA ～Fan meeting 2026～",
-    "date": "2026.10.12-2026.11.29",
-    "category": "EVENT",
-    "venues": [
-      {
-        "date": "2026.10.12",
-        "venue": "大阪府 松下IMPホール 17:00"
-      },
-      {
-        "date": "2026.11.29",
-        "venue": "東京都 東京グローブ座 13:00"
-      },
-      {
-        "date": "2026.11.29",
-        "venue": "東京都 東京グローブ座 17:00"
-      }
-    ],
-    "artists": [
-      "中島裕翔"
     ]
   },
   {

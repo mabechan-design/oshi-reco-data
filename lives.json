@@ -789,32 +789,6 @@
     ]
   },
   {
-    "title": "READING HIGH noir『THANATOS～タナトス～』",
-    "date": "2026.12.19-2026.12.20",
-    "category": "STAGE",
-    "venues": [
-      {
-        "date": "2026.12.19",
-        "venue": "東京都 新国立劇場 中劇場 14:30"
-      },
-      {
-        "date": "2026.12.19",
-        "venue": "東京都 新国立劇場 中劇場 18:30"
-      },
-      {
-        "date": "2026.12.20",
-        "venue": "東京都 新国立劇場 中劇場 13:00"
-      },
-      {
-        "date": "2026.12.20",
-        "venue": "東京都 新国立劇場 中劇場 17:00"
-      }
-    ],
-    "artists": [
-      "相葉雅紀"
-    ]
-  },
-  {
     "title": "Reading Act『スクルージと呼ばれた男2026』",
     "date": "2026.12.23-2026.12.27",
     "category": "STAGE",
@@ -2262,6 +2236,144 @@
     ],
     "artists": [
       "ふぉ〜ゆ〜"
+    ]
+  },
+  {
+    "title": "ミュージカル『THE LOVERS』",
+    "date": "2027.03.27-2027.04.29",
+    "category": "STAGE",
+    "venues": [
+      {
+        "date": "2027.03.27",
+        "venue": "大阪府 オリックス劇場 13:00"
+      },
+      {
+        "date": "2027.03.27",
+        "venue": "大阪府 オリックス劇場 18:00"
+      },
+      {
+        "date": "2027.03.28",
+        "venue": "大阪府 オリックス劇場 13:00"
+      },
+      {
+        "date": "2027.03.29",
+        "venue": "大阪府 オリックス劇場 13:00"
+      },
+      {
+        "date": "2027.03.29",
+        "venue": "大阪府 オリックス劇場 18:00"
+      },
+      {
+        "date": "2027.03.30",
+        "venue": "大阪府 オリックス劇場 13:00"
+      },
+      {
+        "date": "2027.04.05",
+        "venue": "東京都 東京建物 Brillia HALL 18:00"
+      },
+      {
+        "date": "2027.04.06",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.08",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.09",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.10",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.10",
+        "venue": "東京都 東京建物 Brillia HALL 18:00"
+      },
+      {
+        "date": "2027.04.11",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.13",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.14",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.15",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.16",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.17",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.17",
+        "venue": "東京都 東京建物 Brillia HALL 18:00"
+      },
+      {
+        "date": "2027.04.18",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.20",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.20",
+        "venue": "東京都 東京建物 Brillia HALL 18:00"
+      },
+      {
+        "date": "2027.04.21",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.22",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.23",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.24",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.24",
+        "venue": "東京都 東京建物 Brillia HALL 18:00"
+      },
+      {
+        "date": "2027.04.25",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.27",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.28",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      },
+      {
+        "date": "2027.04.28",
+        "venue": "東京都 東京建物 Brillia HALL 18:00"
+      },
+      {
+        "date": "2027.04.29",
+        "venue": "東京都 東京建物 Brillia HALL 13:00"
+      }
+    ],
+    "artists": [
+      "神山智洋"
     ]
   },
   {
